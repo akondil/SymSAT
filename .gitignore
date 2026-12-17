@@ -1,2 +1,6 @@
 bin/
 *.class
+experiments/egg-compare/target/
+.cargo-home/
+__pycache__/
+*.pyc

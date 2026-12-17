@@ -1,0 +1,3799 @@
+{
+  "cases": 57,
+  "observations": 1596,
+  "per_case": [
+    {
+      "engine": "egg",
+      "case": "application-01",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 669407,
+      "output_nodes": 20,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 53,
+      "enodes": 422
+    },
+    {
+      "engine": "egg",
+      "case": "application-02",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1156476,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 193,
+      "enodes": 894
+    },
+    {
+      "engine": "egg",
+      "case": "application-03",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 34195,
+      "output_nodes": 15,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 12,
+      "enodes": 22
+    },
+    {
+      "engine": "egg",
+      "case": "binomial_identity-01",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 37692,
+      "output_nodes": 19,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 14,
+      "enodes": 25
+    },
+    {
+      "engine": "egg",
+      "case": "binomial_identity-02",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 105321,
+      "output_nodes": 29,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 26,
+      "enodes": 70
+    },
+    {
+      "engine": "egg",
+      "case": "binomial_identity-03",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 297027,
+      "output_nodes": 39,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 47,
+      "enodes": 208
+    },
+    {
+      "engine": "egg",
+      "case": "binomial_identity-04",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1155925,
+      "output_nodes": 49,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 83,
+      "enodes": 637
+    },
+    {
+      "engine": "egg",
+      "case": "binomial_identity-05",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2280841,
+      "output_nodes": 59,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 154,
+      "enodes": 1889
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-01",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 22423,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 7,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-02",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 17093,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-03",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 18445,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-04",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 16963,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-05",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 18796,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-06",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 17734,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-07",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 18004,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "distribution_identity-08",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 17293,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-01",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 20840,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 20
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-02",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 21471,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 22
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-03",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 23484,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 22
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-04",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 24557,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 22
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-05",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 19868,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 9,
+      "enodes": 20
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-06",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 21410,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 9,
+      "enodes": 20
+    },
+    {
+      "engine": "egg",
+      "case": "nested_cancel-07",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 199491,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 29,
+      "enodes": 118
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-01",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2535,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 3,
+      "enodes": 4
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-02",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2525,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 3,
+      "enodes": 4
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-03",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 23525,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 22
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-04",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 22764,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 12
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-05",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2256424,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 337,
+      "enodes": 2254
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-06",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 23475,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 8,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-07",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3086,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 7
+    },
+    {
+      "engine": "egg",
+      "case": "rational_arithmetic-08",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 33163,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 12,
+      "enodes": 30
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-01",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12655,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-02",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 13766,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-03",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11943,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-04",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 13606,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-05",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11612,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-06",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 13526,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-07",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 14768,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-08",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12775,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "scaled_cancel-09",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12404,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "sum_scaling-01",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2613555,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 364,
+      "enodes": 2671
+    },
+    {
+      "engine": "egg",
+      "case": "sum_scaling-02",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3821068,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 757,
+      "enodes": 3834
+    },
+    {
+      "engine": "egg",
+      "case": "sum_scaling-03",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3706940,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 897,
+      "enodes": 3984
+    },
+    {
+      "engine": "egg",
+      "case": "sum_scaling-04",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3174314,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "ITERATION_LIMIT": 7
+      },
+      "eclasses": 580,
+      "enodes": 2868
+    },
+    {
+      "engine": "egg",
+      "case": "sum_scaling-05",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4611195,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1112,
+      "enodes": 4412
+    },
+    {
+      "engine": "egg",
+      "case": "trig_sum-01",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 15650,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 13,
+      "enodes": 19
+    },
+    {
+      "engine": "egg",
+      "case": "trig_sum-02",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 20639,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 19,
+      "enodes": 29
+    },
+    {
+      "engine": "egg",
+      "case": "trig_sum-03",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 29085,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 25,
+      "enodes": 40
+    },
+    {
+      "engine": "egg",
+      "case": "trig_sum-04",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 34425,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 31,
+      "enodes": 51
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-01",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 13276,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 7,
+      "enodes": 10
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-02",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12764,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 7,
+      "enodes": 11
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-03",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 10430,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 12
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-04",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 9959,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 12
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-05",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11051,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 12
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-06",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 10049,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 12
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-07",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11562,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 15
+    },
+    {
+      "engine": "egg",
+      "case": "trigonometric-08",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 9839,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 11
+    },
+    {
+      "engine": "egraph",
+      "case": "application-01",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3996833,
+      "output_nodes": 20,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 53,
+      "enodes": 216
+    },
+    {
+      "engine": "egraph",
+      "case": "application-02",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 35073918,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 939,
+      "enodes": 4077
+    },
+    {
+      "engine": "egraph",
+      "case": "application-03",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 234377,
+      "output_nodes": 15,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 12,
+      "enodes": 14
+    },
+    {
+      "engine": "egraph",
+      "case": "binomial_identity-01",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 146550,
+      "output_nodes": 19,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 14,
+      "enodes": 16
+    },
+    {
+      "engine": "egraph",
+      "case": "binomial_identity-02",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1428224,
+      "output_nodes": 29,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 26,
+      "enodes": 40
+    },
+    {
+      "engine": "egraph",
+      "case": "binomial_identity-03",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1710964,
+      "output_nodes": 39,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 47,
+      "enodes": 111
+    },
+    {
+      "engine": "egraph",
+      "case": "binomial_identity-04",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5824019,
+      "output_nodes": 49,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 83,
+      "enodes": 327
+    },
+    {
+      "engine": "egraph",
+      "case": "binomial_identity-05",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 32175630,
+      "output_nodes": 59,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 152,
+      "enodes": 998
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-01",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 252441,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 7,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-02",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 99490,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-03",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 165986,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-04",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 158893,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-05",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 166157,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-06",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 113146,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-07",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 108206,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "distribution_identity-08",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 149756,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-01",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 174603,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 16
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-02",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 316815,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 12,
+      "enodes": 24
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-03",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 280966,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 12,
+      "enodes": 24
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-04",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 203288,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 12,
+      "enodes": 24
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-05",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 236141,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 14,
+      "enodes": 31
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-06",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 223066,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 14,
+      "enodes": 31
+    },
+    {
+      "engine": "egraph",
+      "case": "nested_cancel-07",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2258297,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 29,
+      "enodes": 78
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-01",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 98859,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 6,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-02",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 333396,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 22
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-03",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 247922,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 12,
+      "enodes": 24
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-04",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 111883,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-05",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 46122723,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1495,
+      "enodes": 4242
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-06",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 133775,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "FIXED_POINT": 7
+      },
+      "eclasses": 8,
+      "enodes": 11
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-07",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 309731,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 20
+    },
+    {
+      "engine": "egraph",
+      "case": "rational_arithmetic-08",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 274253,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 13,
+      "enodes": 25
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-01",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 130218,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-02",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 118386,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-03",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 142212,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-04",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 97025,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-05",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 121392,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-06",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 112074,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-07",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 135008,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-08",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 284543,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "scaled_cancel-09",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 144616,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 5,
+      "enodes": 9
+    },
+    {
+      "engine": "egraph",
+      "case": "sum_scaling-01",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 46748776,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1404,
+      "enodes": 4015
+    },
+    {
+      "engine": "egraph",
+      "case": "sum_scaling-02",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 82063914,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "MATCH_LIMIT": 7
+      },
+      "eclasses": 463,
+      "enodes": 1795
+    },
+    {
+      "engine": "egraph",
+      "case": "sum_scaling-03",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 73434235,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1232,
+      "enodes": 3917
+    },
+    {
+      "engine": "egraph",
+      "case": "sum_scaling-04",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 83309350,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1526,
+      "enodes": 4216
+    },
+    {
+      "engine": "egraph",
+      "case": "sum_scaling-05",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 141371936,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NODE_LIMIT": 7
+      },
+      "eclasses": 1654,
+      "enodes": 4814
+    },
+    {
+      "engine": "egraph",
+      "case": "trig_sum-01",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 174443,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 16,
+      "enodes": 23
+    },
+    {
+      "engine": "egraph",
+      "case": "trig_sum-02",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 393701,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 58,
+      "enodes": 119
+    },
+    {
+      "engine": "egraph",
+      "case": "trig_sum-03",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 740222,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 98,
+      "enodes": 206
+    },
+    {
+      "engine": "egraph",
+      "case": "trig_sum-04",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12626172,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 868,
+      "enodes": 2927
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-01",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 140367,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 9,
+      "enodes": 12
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-02",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 120429,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 9,
+      "enodes": 12
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-03",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 227283,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 13
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-04",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 122774,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 13
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-05",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 100391,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 13
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-06",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 128255,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 10,
+      "enodes": 13
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-07",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 138755,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 11,
+      "enodes": 15
+    },
+    {
+      "engine": "egraph",
+      "case": "trigonometric-08",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 171647,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "COST_LOWER_BOUND": 7
+      },
+      "eclasses": 8,
+      "enodes": 10
+    },
+    {
+      "engine": "local_greedy",
+      "case": "application-01",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 28774,
+      "output_nodes": 15,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "application-02",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3256,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "application-03",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4839,
+      "output_nodes": 15,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "binomial_identity-01",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5521,
+      "output_nodes": 19,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "binomial_identity-02",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 8987,
+      "output_nodes": 29,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "binomial_identity-03",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 8987,
+      "output_nodes": 39,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "binomial_identity-04",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11342,
+      "output_nodes": 49,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "binomial_identity-05",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 14929,
+      "output_nodes": 59,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-01",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5601,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-02",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4258,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-03",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5250,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-04",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4128,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-05",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4338,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-06",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4298,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-07",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4438,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "distribution_identity-08",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4739,
+      "output_nodes": 13,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-01",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3025,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-02",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2956,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-03",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2815,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-04",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3015,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-05",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3547,
+      "output_nodes": 9,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-06",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4078,
+      "output_nodes": 9,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "nested_cancel-07",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3326,
+      "output_nodes": 9,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-01",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 13666,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-02",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 23195,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-03",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11462,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-04",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2465,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-05",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4448,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-06",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2966,
+      "output_nodes": 7,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-07",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 28524,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "rational_arithmetic-08",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4298,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-01",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2445,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-02",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2364,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-03",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2504,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-04",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2465,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-05",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2505,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-06",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2455,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-07",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2455,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-08",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2795,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "scaled_cancel-09",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2455,
+      "output_nodes": 5,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "sum_scaling-01",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4449,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "sum_scaling-02",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 8436,
+      "output_nodes": 17,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "sum_scaling-03",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 7083,
+      "output_nodes": 23,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "sum_scaling-04",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 8276,
+      "output_nodes": 29,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "sum_scaling-05",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 9317,
+      "output_nodes": 35,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trig_sum-01",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 17414,
+      "output_nodes": 19,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trig_sum-02",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 23675,
+      "output_nodes": 29,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trig_sum-03",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 28044,
+      "output_nodes": 39,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trig_sum-04",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 33614,
+      "output_nodes": 49,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-01",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 14969,
+      "output_nodes": 9,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-02",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 10800,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-03",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11833,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-04",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 10971,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-05",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 10259,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-06",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 12764,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-07",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 11081,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "local_greedy",
+      "case": "trigonometric-08",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 9889,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "application-01",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 17836150,
+      "output_nodes": 15,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "application-02",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5490261,
+      "output_nodes": 11,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "application-03",
+      "family": "application",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1550267,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "binomial_identity-01",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1935322,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "binomial_identity-02",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2656166,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "binomial_identity-03",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3215523,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "binomial_identity-04",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 3830998,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "binomial_identity-05",
+      "family": "binomial_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4628348,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-01",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1552962,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-02",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1493930,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-03",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1528596,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-04",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1498198,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-05",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1524598,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-06",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1539857,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-07",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1554756,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "distribution_identity-08",
+      "family": "distribution_identity",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1541320,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-01",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1393,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-02",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1283,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-03",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2304,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-04",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1793,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-05",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2405,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-06",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1913,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "nested_cancel-07",
+      "family": "nested_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1964,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-01",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1133,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-02",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2475,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-03",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2575,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-04",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1303,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-05",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 493942,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-06",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 525272,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-07",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2585,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "rational_arithmetic-08",
+      "family": "rational_arithmetic",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2565,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-01",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2555,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-02",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2164,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-03",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2545,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-04",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2705,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-05",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1964,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-06",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1774,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-07",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 1824,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-08",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2575,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "scaled_cancel-09",
+      "family": "scaled_cancel",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 2405,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "sum_scaling-01",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 473643,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "sum_scaling-02",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 499193,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "sum_scaling-03",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 519692,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "sum_scaling-04",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 509101,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "sum_scaling-05",
+      "family": "sum_scaling",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 584194,
+      "output_nodes": 3,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trig_sum-01",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 9831753,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trig_sum-02",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 15940584,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trig_sum-03",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 24172346,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trig_sum-04",
+      "family": "trig_sum",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 35606654,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-01",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 4900517,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-02",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5507184,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-03",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5443263,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-04",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5509929,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-05",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5439576,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-06",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5424767,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-07",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 5194939,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    },
+    {
+      "engine": "sympy",
+      "case": "trigonometric-08",
+      "family": "trigonometric",
+      "successful": 7,
+      "errors": 0,
+      "median_ns": 6330464,
+      "output_nodes": 1,
+      "equivalent": true,
+      "stop_reasons": {
+        "NOT_REPORTED": 7
+      },
+      "eclasses": null,
+      "enodes": null
+    }
+  ],
+  "engine_summary": {
+    "egg": {
+      "cases": 57,
+      "correct": 57,
+      "time_ms": {
+        "n": 57,
+        "median": 0.019868,
+        "q1": 0.012775,
+        "q3": 0.034425,
+        "min": 0.002525,
+        "max": 4.611195
+      },
+      "reduction_pct": {
+        "n": 57,
+        "median": 85.71428571428571,
+        "q1": 80.0,
+        "q3": 90.9090909090909,
+        "min": 0.0,
+        "max": 97.95918367346938
+      }
+    },
+    "egraph": {
+      "cases": 57,
+      "correct": 57,
+      "time_ms": {
+        "n": 57,
+        "median": 0.203288,
+        "q1": 0.133775,
+        "q3": 0.740222,
+        "min": 0.097025,
+        "max": 141.371936
+      },
+      "reduction_pct": {
+        "n": 57,
+        "median": 85.71428571428571,
+        "q1": 80.0,
+        "q3": 90.9090909090909,
+        "min": 0.0,
+        "max": 97.95918367346938
+      }
+    },
+    "local_greedy": {
+      "cases": 57,
+      "correct": 57,
+      "time_ms": {
+        "n": 57,
+        "median": 0.004839,
+        "q1": 0.003025,
+        "q3": 0.011081,
+        "min": 0.002364,
+        "max": 0.033614
+      },
+      "reduction_pct": {
+        "n": 57,
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 80.0
+      }
+    },
+    "sympy": {
+      "cases": 57,
+      "correct": 57,
+      "time_ms": {
+        "n": 57,
+        "median": 0.584194,
+        "q1": 0.002475,
+        "q3": 4.628348,
+        "min": 0.001133,
+        "max": 35.606654
+      },
+      "reduction_pct": {
+        "n": 57,
+        "median": 90.9090909090909,
+        "q1": 80.0,
+        "q3": 92.3076923076923,
+        "min": 0.0,
+        "max": 98.30508474576271
+      }
+    }
+  },
+  "family_summary": [
+    {
+      "engine": "egg",
+      "family": "application",
+      "n": 3,
+      "correct": 3,
+      "median_time_ms": 0.669407,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "egg",
+      "family": "binomial_identity",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 0.297027,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "egg",
+      "family": "distribution_identity",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.017869,
+      "median_reduction_pct": 92.3076923076923
+    },
+    {
+      "engine": "egg",
+      "family": "nested_cancel",
+      "n": 7,
+      "correct": 7,
+      "median_time_ms": 0.021471,
+      "median_reduction_pct": 85.71428571428571
+    },
+    {
+      "engine": "egg",
+      "family": "rational_arithmetic",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.0231195,
+      "median_reduction_pct": 76.36363636363637
+    },
+    {
+      "engine": "egg",
+      "family": "scaled_cancel",
+      "n": 9,
+      "correct": 9,
+      "median_time_ms": 0.012775,
+      "median_reduction_pct": 80.0
+    },
+    {
+      "engine": "egg",
+      "family": "sum_scaling",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 3.70694,
+      "median_reduction_pct": 86.95652173913044
+    },
+    {
+      "engine": "egg",
+      "family": "trig_sum",
+      "n": 4,
+      "correct": 4,
+      "median_time_ms": 0.024862000000000002,
+      "median_reduction_pct": 96.99381078691422
+    },
+    {
+      "engine": "egg",
+      "family": "trigonometric",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.0107405,
+      "median_reduction_pct": 90.9090909090909
+    },
+    {
+      "engine": "egraph",
+      "family": "application",
+      "n": 3,
+      "correct": 3,
+      "median_time_ms": 3.996833,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "egraph",
+      "family": "binomial_identity",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 1.710964,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "egraph",
+      "family": "distribution_identity",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.1543245,
+      "median_reduction_pct": 92.3076923076923
+    },
+    {
+      "engine": "egraph",
+      "family": "nested_cancel",
+      "n": 7,
+      "correct": 7,
+      "median_time_ms": 0.236141,
+      "median_reduction_pct": 85.71428571428571
+    },
+    {
+      "engine": "egraph",
+      "family": "rational_arithmetic",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.26108750000000003,
+      "median_reduction_pct": 76.36363636363637
+    },
+    {
+      "engine": "egraph",
+      "family": "scaled_cancel",
+      "n": 9,
+      "correct": 9,
+      "median_time_ms": 0.130218,
+      "median_reduction_pct": 80.0
+    },
+    {
+      "engine": "egraph",
+      "family": "sum_scaling",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 82.063914,
+      "median_reduction_pct": 86.95652173913044
+    },
+    {
+      "engine": "egraph",
+      "family": "trig_sum",
+      "n": 4,
+      "correct": 4,
+      "median_time_ms": 0.5669615,
+      "median_reduction_pct": 96.99381078691422
+    },
+    {
+      "engine": "egraph",
+      "family": "trigonometric",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.13350499999999998,
+      "median_reduction_pct": 90.9090909090909
+    },
+    {
+      "engine": "local_greedy",
+      "family": "application",
+      "n": 3,
+      "correct": 3,
+      "median_time_ms": 0.004839,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "binomial_identity",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 0.008987,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "distribution_identity",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.0043879999999999995,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "nested_cancel",
+      "n": 7,
+      "correct": 7,
+      "median_time_ms": 0.003025,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "rational_arithmetic",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.007955,
+      "median_reduction_pct": 18.181818181818183
+    },
+    {
+      "engine": "local_greedy",
+      "family": "scaled_cancel",
+      "n": 9,
+      "correct": 9,
+      "median_time_ms": 0.002455,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "sum_scaling",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 0.008276,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "trig_sum",
+      "n": 4,
+      "correct": 4,
+      "median_time_ms": 0.0258595,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "local_greedy",
+      "family": "trigonometric",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.011026000000000001,
+      "median_reduction_pct": 0.0
+    },
+    {
+      "engine": "sympy",
+      "family": "application",
+      "n": 3,
+      "correct": 3,
+      "median_time_ms": 5.490261,
+      "median_reduction_pct": 25.0
+    },
+    {
+      "engine": "sympy",
+      "family": "binomial_identity",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 3.215523,
+      "median_reduction_pct": 97.43589743589743
+    },
+    {
+      "engine": "sympy",
+      "family": "distribution_identity",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 1.5342265,
+      "median_reduction_pct": 92.3076923076923
+    },
+    {
+      "engine": "sympy",
+      "family": "nested_cancel",
+      "n": 7,
+      "correct": 7,
+      "median_time_ms": 0.001913,
+      "median_reduction_pct": 85.71428571428571
+    },
+    {
+      "engine": "sympy",
+      "family": "rational_arithmetic",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 0.0025700000000000002,
+      "median_reduction_pct": 76.36363636363637
+    },
+    {
+      "engine": "sympy",
+      "family": "scaled_cancel",
+      "n": 9,
+      "correct": 9,
+      "median_time_ms": 0.002405,
+      "median_reduction_pct": 80.0
+    },
+    {
+      "engine": "sympy",
+      "family": "sum_scaling",
+      "n": 5,
+      "correct": 5,
+      "median_time_ms": 0.509101,
+      "median_reduction_pct": 86.95652173913044
+    },
+    {
+      "engine": "sympy",
+      "family": "trig_sum",
+      "n": 4,
+      "correct": 4,
+      "median_time_ms": 20.056465,
+      "median_reduction_pct": 96.99381078691422
+    },
+    {
+      "engine": "sympy",
+      "family": "trigonometric",
+      "n": 8,
+      "correct": 8,
+      "median_time_ms": 5.4414195,
+      "median_reduction_pct": 90.9090909090909
+    }
+  ],
+  "elapsed_seconds": 35.4615535736084
+}

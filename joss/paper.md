@@ -29,7 +29,7 @@ exact arbitrary-precision rational arithmetic, analytical differentiation, an
 equivalence query, and numerical code generation to Java and C. Every search is bounded
 by explicit node, iteration, work, match and integer-bit limits, so searches terminate
 and return the best representation found within the budget. Built-in cancellation rules
-are guarded by a conservative definedness and nonzero analysis. The project ships 829
+are guarded by a conservative definedness and nonzero analysis. The project ships 840
 automated checks covering semantics, definedness, assumptions, code generation, cost
 bounds, resource limits and the command-line interface.
 

@@ -128,7 +128,11 @@ public class CodeGenerator {
         }
         sb.append(") {\n");
         appendChecks(sb, parameters, assumptions, true);
-        sb.append("    return ").append(toCExpr(expr)).append(";\n");
+        Map<Exp,Integer> occurrences=new HashMap<>();
+        countOccurrences(expr,occurrences);
+        Map<Exp,String> temporaries=new LinkedHashMap<>();
+        appendCTemporaries(expr,occurrences,temporaries,sb);
+        sb.append("    return ").append(toCExpr(expr,temporaries)).append(";\n");
         sb.append("}\n");
         return sb.toString();
     }
@@ -144,6 +148,18 @@ public class CodeGenerator {
         for(Exp child:SearchLimits.children(expression))appendTemporaries(child,counts,temporaries,output);
         if(counts.get(expression)>1 && !(expression instanceof Const) && !(expression instanceof Symbol)) {
             String value=toJavaExpr(expression,temporaries);
+            String name="_symsat"+temporaries.size();
+            temporaries.put(expression,name);
+            output.append("    double ").append(name).append(" = ").append(value).append(";\n");
+        }
+    }
+
+    private static void appendCTemporaries(Exp expression,Map<Exp,Integer> counts,
+                                            Map<Exp,String> temporaries,StringBuilder output) {
+        if(temporaries.containsKey(expression))return;
+        for(Exp child:SearchLimits.children(expression))appendCTemporaries(child,counts,temporaries,output);
+        if(counts.get(expression)>1 && !(expression instanceof Const) && !(expression instanceof Symbol)) {
+            String value=toCExpr(expression,temporaries);
             String name="_symsat"+temporaries.size();
             temporaries.put(expression,name);
             output.append("    double ").append(name).append(" = ").append(value).append(";\n");
@@ -194,37 +210,41 @@ public class CodeGenerator {
     }
 
     private static String toCExpr(Exp e) {
+        return toCExpr(e,Collections.emptyMap());
+    }
+
+    private static String toCExpr(Exp e,Map<Exp,String> temporaries) {
+        String shared=temporaries.get(e);
+        if(shared!=null)return shared;
         if (e instanceof Const) {
-            Rational r = ((Const) e).val;
-            if (r.isInteger()) return r.getNum().toString() + ".0";
-            return "(" + r.getNum() + ".0 / " + r.getDen() + ".0)";
+            return Double.toHexString(Binary64.fromRational(((Const) e).val));
         }
         if (e instanceof Symbol) {
             return ((Symbol) e).name;
         }
         if (e instanceof Plus) {
-            return "(" + toCExpr(((Plus) e).a) + " + " + toCExpr(((Plus) e).b) + ")";
+            return "(" + toCExpr(((Plus) e).a,temporaries) + " + " + toCExpr(((Plus) e).b,temporaries) + ")";
         }
         if (e instanceof Minus) {
-            return "(" + toCExpr(((Minus) e).a) + " - " + toCExpr(((Minus) e).b) + ")";
+            return "(" + toCExpr(((Minus) e).a,temporaries) + " - " + toCExpr(((Minus) e).b,temporaries) + ")";
         }
         if (e instanceof Multiply) {
-            return "(" + toCExpr(((Multiply) e).a) + " * " + toCExpr(((Multiply) e).b) + ")";
+            return "(" + toCExpr(((Multiply) e).a,temporaries) + " * " + toCExpr(((Multiply) e).b,temporaries) + ")";
         }
         if (e instanceof Divide) {
-            return "(" + toCExpr(((Divide) e).a) + " / " + toCExpr(((Divide) e).b) + ")";
+            return "(" + toCExpr(((Divide) e).a,temporaries) + " / " + toCExpr(((Divide) e).b,temporaries) + ")";
         }
         if (e instanceof Power) {
-            return "pow(" + toCExpr(((Power) e).base) + ", " + toCExpr(((Power) e).exp) + ")";
+            return "pow(" + toCExpr(((Power) e).base,temporaries) + ", " + toCExpr(((Power) e).exp,temporaries) + ")";
         }
         if (e instanceof UnaryMinus) {
-            return "(-" + toCExpr(((UnaryMinus) e).a) + ")";
+            return "(-" + toCExpr(((UnaryMinus) e).a,temporaries) + ")";
         }
         if (e instanceof FunctionCall) {
             FunctionCall f = (FunctionCall) e;
             String fn = f.name.toLowerCase(Locale.ROOT);
             if (f.args.size() != 1) throw new UnsupportedOperationException("Code generation requires a unary function: " + f.name);
-            String argStr = toCExpr(f.args.get(0));
+            String argStr = toCExpr(f.args.get(0),temporaries);
             switch (fn) {
                 case "sin": return "sin(" + argStr + ")";
                 case "cos": return "cos(" + argStr + ")";

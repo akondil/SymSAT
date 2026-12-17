@@ -9,14 +9,15 @@ and numerical code generation to Java and C.
 
 ## Requirements
 
-- JDK 21. The test suite needs no C compiler.
+- JDK 21. The C code-generation tests additionally need a C99 compiler (cc).
+- The optional egg comparison study needs Rust/Cargo and SymPy (Python 3 with SymPy 1.12).
 
 ## Quick start
 
 ```bash
 bash run.sh 'simplify sin(x)^2 + cos(x)^2 + 4;'
 bash run.sh --file prog.txt
-bash test.sh          # 829 checks
+bash test.sh          # 840 checks
 bash benchmark.sh     # 7-example demonstration (single-run, not a performance study)
 ```
 
@@ -40,7 +41,24 @@ simplify x/x;
 - `src/lang/` — Java sources (parser, e-graph engine, differentiation, code generation).
 - `test.sh`, `run.sh`, `benchmark.sh` — build and run scripts.
 - `examples/` — sample programs.
-- `experiments/` — reproducible local study (`run_study.py`, frozen corpus, protocol).
+- `experiments/` — frozen corpora and studies (`run_study.py`, `revision_study.py`, `revision_tools.py`, `codegen_study.py`).
+- `experiments/egg-compare/` — Rust/egg comparison harness for the revision study.
+
+## Reproducibility study
+
+The frozen 57-expression corpus is `experiments/cases_revision.json`. To reproduce the
+revision study, build the egg harness and run:
+
+```bash
+cd experiments/egg-compare
+cargo build --release
+cd ../..
+python3 experiments/revision_study.py --egg --out experiments/runs/reproduction
+```
+
+The raw results used in the IJSEKE revision are in
+`experiments/runs/revision-20261217-v1/`. The Java code-generation microbenchmark can be
+regenerated with `python3 experiments/codegen_study.py`.
 
 ## Correctness boundaries
 
@@ -53,16 +71,16 @@ simplify x/x;
 
 ## Testing
 
-`bash test.sh` runs 829 checks across semantic, domain, assumption, code-generation,
-simplification, cost-lower-bound, resource-limit, language/CLI, and Java CSE/constant
-conversion groups.
+`bash test.sh` runs 840 checks across semantic, domain, assumption, code generation
+(Java and C), simplification, cost-lower-bound, resource-limit, language/CLI, Java
+CSE/constant-conversion, and C CSE/constant-conversion groups.
 
 ## Citing
 
 If you use SymSAT in research, please cite it via `CITATION.cff` or:
 
 Kondiloğlu, A., & Pehlivan, H. (2026). SymSAT: A budgeted equality-saturation DSL for
-symbolic simplification (v1.0). Zenodo. https://doi.org/10.5281/zenodo.23536493
+symbolic simplification (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.23536492
 
 ## License
 

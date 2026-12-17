@@ -11,3 +11,4 @@ DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 "${JAVA:-java}" -cp "$DIR/bin" lang.ResourceRegressionTest
 "${JAVA:-java}" -cp "$DIR/bin" lang.LanguageRegressionTest
 "${JAVA:-java}" -cp "$DIR/bin" lang.JavaEmissionRegressionTest
+"${JAVA:-java}" -cp "$DIR/bin" lang.CEmissionRegressionTest

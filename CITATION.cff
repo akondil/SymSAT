@@ -12,8 +12,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-0672-9009"
     email: pehlivan@ktu.edu.tr
     affiliation: "Karadeniz Technical University, Department of Computer Engineering, Trabzon, Türkiye"
-version: 1.0.0
-doi: 10.5281/zenodo.23536493
-date-released: 2026-10-21
+version: 1.1.0
+doi: 10.5281/zenodo.23536492
+date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/akondil/SymSAT"
